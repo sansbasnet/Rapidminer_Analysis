@@ -1,7 +1,7 @@
 # Rapidminer_Analysis
 Hotel Reviews Analysis using RapidMiner
 
-**Project File:** `RAPIDMINER_ANALYSIS.pdf`
+**Project File:** [RAPIDMINER_ANALYSIS.pdf](./RAPIDMINER_ANALYSIS.pdf)
 
 ## Summary
 This project analyzes hotel reviews using **RapidMiner** to uncover patterns in customer feedback. The dataset contains over 6,000 reviews with both structured ratings and unstructured review text. Using **text preprocessing** and **K-Means clustering**, the reviews were grouped into four clusters highlighting themes such as:
